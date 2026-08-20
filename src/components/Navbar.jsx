@@ -22,7 +22,7 @@ export const Navbar = ({ onOpenBooking }) => {
           <a href="#philosophy" className="hover:text-[#121212] transition-colors">Philosophy</a>
           <a href="#calculator" className="hover:text-[#121212] transition-colors">Economics</a>
           <a href="#stacks" className="hover:text-[#121212] transition-colors">Scope</a>
-          <a href="#defense" className="hover:text-[#121212] transition-colors">Viva Defense</a>
+          <a href="#syndicate" className="hover:text-[#121212] transition-colors">Syndicate</a>
           <a href="#package" className="hover:text-[#121212] transition-colors">Inclusions</a>
         </nav>
 

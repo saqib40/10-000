@@ -4,7 +4,7 @@ import { Hero } from './components/Hero';
 import { PhilosophicalManifesto } from './components/PhilosophicalManifesto';
 import { ProjectCalculator } from './components/ProjectCalculator';
 import { TechStackShowcase } from './components/TechStackShowcase';
-import { VivaDefenseGenerator } from './components/VivaDefenseGenerator';
+import { SyndicateProfiles } from './components/SyndicateProfiles';
 import { PricingGuarantee } from './components/PricingGuarantee';
 import { FakeReviews } from './components/FakeReviews';
 import { ProjectIntakeModal } from './components/ProjectIntakeModal';
@@ -36,7 +36,7 @@ export function App() {
         <PhilosophicalManifesto />
         <ProjectCalculator onOpenBooking={() => handleOpenBooking('')} />
         <TechStackShowcase onOpenBooking={handleOpenBooking} />
-        <VivaDefenseGenerator />
+        <SyndicateProfiles />
         <PricingGuarantee onOpenBooking={() => handleOpenBooking('')} />
         <FakeReviews />
       </main>

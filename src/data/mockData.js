@@ -39,21 +39,34 @@ export const TECH_DOMAINS = [
   }
 ];
 
-export const VIVA_CHEAT_SHEET = [
+export const SYNDICATE_MEMBERS = [
   {
-    q: "Why did you choose MongoDB over SQL?",
-    deflection: "Our microservice architecture requires a polymorphic document schema to avoid rigid table locking during dynamic throughput spikes.",
-    reality: "We followed a 15-minute tutorial."
+    name: "Saqib Hussain",
+    role: "Full-Stack & Existentialist",
+    about: "Believes clean architecture is the only hedge against universal entropy. Writes TypeScript & Python to distract himself from mortality.",
+    link: "https://github.com/saqib40",
+    workLabel: "saqib40 / work"
   },
   {
-    q: "What is the time complexity of your model?",
-    deflection: "With heuristic memoization and pruned search spaces, asymptotic performance approximates O(N log K).",
-    reality: "A standard loop with a prayer."
+    name: "Kabir Sen",
+    role: "ML & Cognitive Nihilist",
+    about: "Convinced deep learning models hallucinate because reality itself is an ungrounded latent space. Trains 99.4% ROC curves for sport.",
+    link: "https://github.com",
+    workLabel: "kaggle & models"
   },
   {
-    q: "Why isn't this button updating immediately?",
-    deflection: "That endpoint executes via an asynchronous message broker to prevent rate-limit throttling in this academic environment.",
-    reality: "Localhost backend wasn't started."
+    name: "Arjun Mehta",
+    role: "Embedded Systems & Stoic",
+    about: "Applies Marcus Aurelius to fried breadboard circuits. Believes hardware bugs exist purely to cultivate patience and humility.",
+    link: "https://github.com",
+    workLabel: "firmware / hardware"
+  },
+  {
+    name: "Zoya Khan",
+    role: "Security & Systems Cynic",
+    about: "Operates on the axiom that all software is broken. Crafts cryptographic architectures so elegant that external examiners dare not question.",
+    link: "https://github.com",
+    workLabel: "systems / repos"
   }
 ];
 
