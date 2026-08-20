@@ -62,7 +62,7 @@ export const SYNDICATE_MEMBERS = [
     workLabel: "hamza / models"
   },
   {
-    name: "Sodhi Hardware Wala",
+    name: "Sodhi Hardware",
     role: "Embedded Systems & Stoic",
     about: "Can solder fried ESP32 pins in a moving auto-rickshaw. Quotes Marcus Aurelius whenever a circuit catches fire during external demo day.",
     link: "https://github.com",
