@@ -50,10 +50,10 @@ export function App() {
       />
 
       {/* Subtle Floating Contact Pill */}
-      <div className="fixed bottom-6 right-6 z-40">
+      <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40">
         <button
           onClick={() => handleOpenBooking('')}
-          className="flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#121212] text-white text-xs font-medium shadow-md hover:bg-[#2a2a2a] transition-all"
+          className="flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full bg-[#121212] text-white text-xs font-medium shadow-lg hover:bg-[#2a2a2a] transition-all cursor-pointer"
         >
           <span>Commission (₹10k)</span>
           <ArrowUpRight className="w-3.5 h-3.5" />
