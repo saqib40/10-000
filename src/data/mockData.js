@@ -78,21 +78,3 @@ export const DELIVERABLES = [
   "Pre-recorded demo video proof (in case campus Wi-Fi fails)",
   "WhatsApp support call before your final evaluation"
 ];
-
-export const REVIEWS = [
-  {
-    quote: "Our group split ₹10,000 four ways (₹2,500 each). We went to Goa while FF01 delivered the entire ML project and report. Scored 9.5 GPA.",
-    author: "Rohan & Team",
-    college: "Batch of '24"
-  },
-  {
-    quote: "The external examiner looked at the LaTeX report, nodded silently for 3 minutes, and gave full marks. Easiest 4 credits of my life.",
-    author: "Ananya M.",
-    college: "B.Tech CSE"
-  },
-  {
-    quote: "No drama, no scope creep, clean code that actually worked. Worth every single rupee.",
-    author: "Karthik R.",
-    college: "ECE Final Year"
-  }
-];

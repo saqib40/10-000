@@ -6,7 +6,6 @@ import { ProjectCalculator } from './components/ProjectCalculator';
 import { TechStackShowcase } from './components/TechStackShowcase';
 import { SyndicateProfiles } from './components/SyndicateProfiles';
 import { PricingGuarantee } from './components/PricingGuarantee';
-import { FakeReviews } from './components/FakeReviews';
 import { ProjectIntakeModal } from './components/ProjectIntakeModal';
 import { Footer } from './components/Footer';
 import { ArrowUpRight } from 'lucide-react';
@@ -38,7 +37,6 @@ export function App() {
         <TechStackShowcase onOpenBooking={handleOpenBooking} />
         <SyndicateProfiles />
         <PricingGuarantee onOpenBooking={() => handleOpenBooking('')} />
-        <FakeReviews />
       </main>
 
       {/* Footer */}
