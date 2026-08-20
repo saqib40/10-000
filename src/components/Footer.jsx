@@ -15,10 +15,12 @@ export const Footer = ({ onOpenBooking }) => {
         <div className="flex items-center gap-6">
           <a href="#philosophy" className="hover:text-[#121212] transition-colors">Philosophy</a>
           <a href="#calculator" className="hover:text-[#121212] transition-colors">Economics</a>
+          <a href="#stacks" className="hover:text-[#121212] transition-colors">Scope</a>
+          <a href="#ff01" className="hover:text-[#121212] transition-colors">FF01</a>
           <a href="#package" className="hover:text-[#121212] transition-colors">Package</a>
           <button
             onClick={() => onOpenBooking()}
-            className="hover:text-[#121212] transition-colors underline"
+            className="hover:text-[#121212] transition-colors"
           >
             Contact
           </button>
