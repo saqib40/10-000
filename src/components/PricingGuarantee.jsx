@@ -22,7 +22,7 @@ export const PricingGuarantee = ({ onOpenBooking }) => {
             {/* Price Column */}
             <div className="md:col-span-5 space-y-4 md:border-r md:border-[#ecece6] md:pr-8">
               <div className="text-[11px] font-mono-code text-[#5a5a54] uppercase tracking-wider">
-                Full Syndicate Package
+                Full FF01 Package
               </div>
               <div className="font-mono-code text-5xl font-bold text-[#121212] tracking-tight">
                 ₹10,000

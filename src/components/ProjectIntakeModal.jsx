@@ -19,7 +19,7 @@ export const ProjectIntakeModal = ({ isOpen, onClose, initialTopic = '' }) => {
     e.preventDefault();
     setSubmitted(true);
 
-    const message = `Hello Syndicate! 🎓 Requesting Final Year Project (Flat ₹10,000).
+    const message = `Hello FF01! 🎓 Requesting Final Year Project (Flat ₹10,000).
 - Name: ${name || 'Senior'}
 - College: ${college || 'N/A'}
 - Topic: ${topic || 'Need recommendation'}
@@ -147,7 +147,7 @@ export const ProjectIntakeModal = ({ isOpen, onClose, initialTopic = '' }) => {
               </div>
 
               <div className="p-3 bg-[#f5f5f1] rounded-xl border border-[#dcdcd4] flex items-center justify-between text-xs font-mono-code">
-                <span className="text-[#5a5a54]">Fixed Syndicate Fee:</span>
+                <span className="text-[#5a5a54]">Fixed FF01 Fee:</span>
                 <span className="font-bold text-[#121212]">₹10,000 Flat</span>
               </div>
 

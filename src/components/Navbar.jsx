@@ -10,7 +10,7 @@ export const Navbar = ({ onOpenBooking }) => {
         <a href="#" className="flex items-center gap-2.5 group">
           <span className="w-2 h-2 rounded-full bg-black"></span>
           <span className="font-semibold tracking-tight text-sm text-[#121212]">
-            The Syndicate
+            FF01
           </span>
           <span className="text-[11px] font-mono-code px-2 py-0.5 rounded border border-[#dcdcd4] text-[#5a5a54] bg-[#ecece6]">
             ₹10k Flat
@@ -22,7 +22,7 @@ export const Navbar = ({ onOpenBooking }) => {
           <a href="#philosophy" className="hover:text-[#121212] transition-colors">Philosophy</a>
           <a href="#calculator" className="hover:text-[#121212] transition-colors">Economics</a>
           <a href="#stacks" className="hover:text-[#121212] transition-colors">Scope</a>
-          <a href="#syndicate" className="hover:text-[#121212] transition-colors">Syndicate</a>
+          <a href="#ff01" className="hover:text-[#121212] transition-colors">FF01</a>
           <a href="#package" className="hover:text-[#121212] transition-colors">Inclusions</a>
         </nav>
 

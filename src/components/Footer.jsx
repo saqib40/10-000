@@ -7,7 +7,7 @@ export const Footer = ({ onOpenBooking }) => {
         
         <div className="flex items-center gap-2">
           <span className="w-1.5 h-1.5 rounded-full bg-[#121212]"></span>
-          <span className="font-medium text-[#121212]">The Project Syndicate</span>
+          <span className="font-medium text-[#121212]">FF01</span>
           <span>•</span>
           <span className="font-mono-code">₹10,000 Flat</span>
         </div>

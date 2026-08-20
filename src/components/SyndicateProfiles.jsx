@@ -4,12 +4,12 @@ import { ArrowUpRight } from 'lucide-react';
 
 export const SyndicateProfiles = () => {
   return (
-    <section id="syndicate" className="py-16 border-b border-[#dcdcd4]">
+    <section id="ff01" className="py-16 border-b border-[#dcdcd4]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
         
         <div className="mb-10">
           <span className="text-[11px] font-mono-code uppercase tracking-wider text-[#5a5a54] block mb-2">
-            The Syndicate
+            FF01
           </span>
           <h2 className="font-serif-display text-3xl sm:text-4xl text-[#121212] font-normal">
             Graduated alumni behind the code

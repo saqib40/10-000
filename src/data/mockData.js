@@ -81,7 +81,7 @@ export const DELIVERABLES = [
 
 export const REVIEWS = [
   {
-    quote: "Our group split ₹10,000 four ways (₹2,500 each). We went to Goa while the Syndicate delivered the entire ML project and report. Scored 9.5 GPA.",
+    quote: "Our group split ₹10,000 four ways (₹2,500 each). We went to Goa while FF01 delivered the entire ML project and report. Scored 9.5 GPA.",
     author: "Rohan & Team",
     college: "Batch of '24"
   },
