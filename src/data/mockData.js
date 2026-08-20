@@ -45,28 +45,28 @@ export const SYNDICATE_MEMBERS = [
     role: "Full-Stack & Existentialist",
     about: "Architects fault-tolerant distributed systems to distract himself from mortality. Believes clean TypeScript is the only antidote to universal chaos.",
     link: "https://github.com/saqib40",
-    workLabel: "saqib40 / code"
+    workLabel: "saqib40"
   },
   {
     name: "Guruji Ginny",
     role: "Spiritual Backend Counsel",
     about: "Dispenses metaphysical wisdom alongside zero-latency APIs. Convinced that 90% of college software emergencies resolve with quiet acceptance and a server reboot.",
-    link: "https://github.com",
-    workLabel: "ginny / repos"
+    link: "https://github.com/ginnysingh789",
+    workLabel: "ginnysingh789"
   },
   {
     name: "Hamza ML",
     role: "Deep Learning Alchemist",
     about: "Extracts 99.4% ROC curves from 14 blurry Kaggle JPEGs. Treats mathematical gradient descent as an introspective spiritual journey.",
-    link: "https://github.com",
-    workLabel: "hamza / models"
+    link: "https://github.com/hamzabhat",
+    workLabel: "hamzabhat"
   },
   {
     name: "Sodhi Hardware",
     role: "Embedded Systems & Stoic",
     about: "Can solder fried ESP32 pins in a moving auto-rickshaw. Quotes Marcus Aurelius whenever a circuit catches fire during external demo day.",
-    link: "https://github.com",
-    workLabel: "sodhi / firmware"
+    link: null,
+    workLabel: "offline / hardware only"
   }
 ];
 

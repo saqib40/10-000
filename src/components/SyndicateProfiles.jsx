@@ -45,15 +45,21 @@ export const SyndicateProfiles = () => {
                 <span className="text-[11px] font-mono-code text-[#8e8e84]">
                   Portfolio / Code
                 </span>
-                <a
-                  href={member.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs font-medium text-[#121212] hover:underline inline-flex items-center gap-1"
-                >
-                  <span>{member.workLabel}</span>
-                  <ArrowUpRight className="w-3 h-3" />
-                </a>
+                {member.link ? (
+                  <a
+                    href={member.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs font-medium text-[#121212] hover:underline inline-flex items-center gap-1"
+                  >
+                    <span>{member.workLabel}</span>
+                    <ArrowUpRight className="w-3 h-3" />
+                  </a>
+                ) : (
+                  <span className="text-xs font-mono-code text-[#8e8e84] cursor-default">
+                    {member.workLabel}
+                  </span>
+                )}
               </div>
             </div>
           ))}
