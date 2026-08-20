@@ -33,7 +33,7 @@ export const Hero = ({ onOpenBooking }) => {
 
         {/* Subtext */}
         <p className="text-base sm:text-lg text-[#5a5a54] max-w-2xl leading-relaxed mb-8 font-normal">
-          Any complexity, any tech stack. Complete source code, 70-page IEEE black-book report, presentation slides, and viva defense cheat-sheet for a flat ₹10,000.
+          Any complexity, any tech stack. Complete source code, well-structured README walkthrough, demo video proof, and pre-viva support for a flat ₹10,000.
         </p>
 
         {/* Action Row */}

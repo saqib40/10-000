@@ -72,9 +72,7 @@ export const SYNDICATE_MEMBERS = [
 
 export const DELIVERABLES = [
   "Complete, clean, tested source code (any tech stack)",
-  "60–80 page IEEE / university format black-book report",
-  "25-slide presentation deck designed for review panels",
-  "Viva defense cheat-sheet with answers to common examiner questions",
+  "A very well-structured README explaining every single part of the project",
   "Pre-recorded demo video proof (in case campus Wi-Fi fails)",
   "WhatsApp support call before your final evaluation"
 ];

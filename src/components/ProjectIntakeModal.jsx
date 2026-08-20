@@ -74,7 +74,7 @@ export const ProjectIntakeModal = ({ isOpen, onClose, initialTopic = '' }) => {
                 Commission Your Project
               </h3>
               <p className="text-xs text-[#5a5a54] mt-1">
-                Flat ₹10,000. Full code, 70-page black-book report, PPT, and viva preparation.
+                Flat ₹10,000. Full code, comprehensive README walkthrough, demo video, and pre-viva support.
               </p>
             </div>
 
