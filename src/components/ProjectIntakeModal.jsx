@@ -26,7 +26,7 @@ export const ProjectIntakeModal = ({ isOpen, onClose, initialTopic = '' }) => {
 - Stack: ${stack}
 - Deadline: ${deadline}`;
 
-    const url = `https://wa.me/919999999999?text=${encodeURIComponent(message)}`;
+    const url = `https://wa.me/916005113384?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
   };
 
