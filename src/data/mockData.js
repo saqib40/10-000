@@ -41,32 +41,32 @@ export const TECH_DOMAINS = [
 
 export const SYNDICATE_MEMBERS = [
   {
-    name: "Saqib Hussain",
+    name: "Saqib Koshur",
     role: "Full-Stack & Existentialist",
-    about: "Believes clean architecture is the only hedge against universal entropy. Writes TypeScript & Python to distract himself from mortality.",
+    about: "Architects fault-tolerant distributed systems to distract himself from mortality. Believes clean TypeScript is the only antidote to universal chaos.",
     link: "https://github.com/saqib40",
-    workLabel: "saqib40 / work"
+    workLabel: "saqib40 / code"
   },
   {
-    name: "Kabir Sen",
-    role: "ML & Cognitive Nihilist",
-    about: "Convinced deep learning models hallucinate because reality itself is an ungrounded latent space. Trains 99.4% ROC curves for sport.",
+    name: "Guruji Ginny",
+    role: "Spiritual Backend Counsel",
+    about: "Dispenses metaphysical wisdom alongside zero-latency APIs. Convinced that 90% of college software emergencies resolve with quiet acceptance and a server reboot.",
     link: "https://github.com",
-    workLabel: "kaggle & models"
+    workLabel: "ginny / repos"
   },
   {
-    name: "Arjun Mehta",
+    name: "Hamza ML",
+    role: "Deep Learning Alchemist",
+    about: "Extracts 99.4% ROC curves from 14 blurry Kaggle JPEGs. Treats mathematical gradient descent as an introspective spiritual journey.",
+    link: "https://github.com",
+    workLabel: "hamza / models"
+  },
+  {
+    name: "Sodhi Hardware Wala",
     role: "Embedded Systems & Stoic",
-    about: "Applies Marcus Aurelius to fried breadboard circuits. Believes hardware bugs exist purely to cultivate patience and humility.",
+    about: "Can solder fried ESP32 pins in a moving auto-rickshaw. Quotes Marcus Aurelius whenever a circuit catches fire during external demo day.",
     link: "https://github.com",
-    workLabel: "firmware / hardware"
-  },
-  {
-    name: "Zoya Khan",
-    role: "Security & Systems Cynic",
-    about: "Operates on the axiom that all software is broken. Crafts cryptographic architectures so elegant that external examiners dare not question.",
-    link: "https://github.com",
-    workLabel: "systems / repos"
+    workLabel: "sodhi / firmware"
   }
 ];
 
